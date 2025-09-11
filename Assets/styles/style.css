@@ -730,8 +730,9 @@ img {
 }
 .instagram-grid {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, 185px);;
     justify-items: center;
+    margin: auto 30px;
 }
 .instagram-grid img {
     width: 188px;
