@@ -587,7 +587,9 @@ img {
 }
 .collection-card {
     position: relative;
-    background-size: cover;
+    background-size:contain;
+    background-position: center;
+    background-repeat: no-repeat;
     padding: 24px;
     color: #141718;
     display: flex;
@@ -739,8 +741,7 @@ img {
 .instagram-grid {
     display: grid;
     grid-template-columns: repeat(2, 185px);;
-    justify-items: center;
-    margin: auto 100px;
+    justify-content: center;
 }
 .instagram-grid img {
     width: 188px;
