@@ -387,20 +387,12 @@ img {
 /* --- Featured Products Section--- */
 .products-grid {
     display: flex;
-    overflow-x:visible;
-    gap: 16px;
-    padding: 0 20px 24px 20px;
-    scroll-snap-type: x mandatory;
-}
-
-.products-grid {
-    display: flex;
-    overflow-x: auto;
+    overflow-x:auto;
     gap: 24px;
     scroll-snap-type: x mandatory;
     width: 100%;
     box-sizing: border-box; 
-    padding: 0 20px 24px 20px;
+    margin: 0 20px 24px 0;
 }
 
 .products-grid .product-card {
@@ -666,11 +658,23 @@ img {
 
 /* --- Newsletter Section --- */
 .newsletter-section {
-    background-color: #141718;
+    background-color: #070808;
     color: #FFFFFF;
     text-align: center;
     padding: 60px 20px;
+    position: relative;
+    overflow: hidden;
 }
+
+.background-images{
+    display: none;
+}
+
+.newsletter-content {
+    position: relative;
+    z-index: 2;
+}
+
 .newsletter-section p {
     color: var(--secondary-text);
     margin: 16px 0 32px;
@@ -683,6 +687,7 @@ img {
     padding-bottom: 8px;
     display: flex;
     align-items: center;
+    z-index: 2;
 }
 .newsletter-form .fa-envelope {
     color: var(--secondary-text);
@@ -900,6 +905,8 @@ img {
 
     .categories-grid {
         grid-template-columns: repeat(3, 1fr);
+        max-width: 75%;
+        margin-left: 175px;
     }
 
     .offer-section {
@@ -919,6 +926,26 @@ img {
         grid-template-columns: repeat(3, 1fr);
         gap: 32px;
     }
+    
+    .background-images {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        z-index: 1;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0 15%;
+    }
+
+    .background-images img {
+        max-height: 100%;
+        width: auto;
+        opacity: 0.5;
+    }
+
     
     .instagram-grid {
         grid-template-columns: repeat(3, 1fr);
