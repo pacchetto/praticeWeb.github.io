@@ -360,8 +360,13 @@ img {
 }
 
 /* --- General Section --- */
-.products-section, .categories-section, .collection-section, .articles-section, .instagram-section {
+.products-section, .categories-section, 
+.collection-section, .articles-section{
     padding: 60px 0;
+}
+
+.instagram-section {
+    padding-top: 60px;
 }
 
 .container {
@@ -481,16 +486,13 @@ img {
     display: grid;
     margin: auto 50px;
     grid-template-columns: repeat(2, 1fr);
-    gap: 16px;
+    gap: 24px;
 }
 
 .category-item {
     display: flex;
-    /* Розташовуємо елементи один під одним (зображення над текстом) */
     flex-direction: column;
-    /* ЦЕНТРУВАННЯ ПО ГОРИЗОНТАЛІ */
     align-items: center;
-    /* Центруємо сам текст, якщо він займає кілька рядків */
     text-align: center;
   }
 
@@ -644,6 +646,7 @@ img {
     display: grid;
     grid-template-columns: 1fr;
     gap: 24px;
+    margin: 0 20px;
 }
 .article-card img {
     width: auto;
@@ -703,6 +706,10 @@ img {
 }
 
 /* --- Instagram Section --- */
+.instagram-posts{
+    align-items: center;
+    text-align: center;
+}
 .newsfeed-tag {
     font-weight: bold;
     color: var(--secondary-text);
@@ -724,6 +731,7 @@ img {
 .instagram-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
+    justify-items: center;
 }
 .instagram-grid img {
     width: 188px;
@@ -818,6 +826,10 @@ img {
     .products-section, .categories-section, 
     .collection-section, .articles-section{
         padding: 80px 40px;
+    }
+
+    .instagram-grid{
+        padding: 0 40px;
     }
 
     .discount-propose{
