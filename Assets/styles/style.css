@@ -479,6 +479,7 @@ img {
 /* --- Shop by Categories Section --- */
 .categories-grid {
     display: grid;
+    margin: auto 50px;
     grid-template-columns: repeat(2, 1fr);
     gap: 16px;
 }
@@ -645,7 +646,8 @@ img {
     gap: 24px;
 }
 .article-card img {
-    width: 100%;
+    width: auto;
+    height: 325px;
     margin-bottom: 16px;
     border-radius: 8px;
 }
@@ -813,8 +815,9 @@ img {
         font-size: 2.5rem;
         margin-bottom: 48px;
     }
-    .products-section, .categories-section, .collection-section, .articles-section, .instagram-section {
-        padding: 80px 0;
+    .products-section, .categories-section, 
+    .collection-section, .articles-section{
+        padding: 80px 40px;
     }
 
     .discount-propose{
